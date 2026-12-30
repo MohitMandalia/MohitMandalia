@@ -1,66 +1,61 @@
-<h1 align="center">Hi, I'm Mohit 👋</h1>
-<p align="center">Software Engineer — Android · iOS · Full-Stack · AI</p>
+<img src="https://github.com/user-attachments/assets/f252315e-c235-487d-b2f5-0c7cce167f70" width="100%" alt="Mohit Mandalia — Software engineer in Berlin, Germany">
 
-### About Me
-
-Right now I'm deep in AI — evaluating model-generated code and helping shape how frontier models write better software. Before that, I spent 6+ years building the infrastructure other engineers build on: UI toolkits, SDKs, real-time collaboration tools — across **Android, iOS, and the web**.
-
-- 🔭 Currently evaluating & improving AI-generated code, and shaping how frontier models write software
-- 🛠️ Built UI kits and SDKs used in production at **Credit Karma** and **Zendrive**
-- 🎹 Founding engineer on **Riffle Studio** — a real-time, infinite-canvas music collaboration tool
-- 🌱 Contributor to open-source projects like **PostHog**, **Google Horologist**, and **Ivy Wallet** (3.2k+ ⭐)
-- 🎸 When I'm not writing code, I'm probably playing guitar, keyboard, or kalimba — [I make videos about it](https://www.youtube.com/@MohitMandalia)
-
----
-
-### Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,swift,ts,js,python,react,nextjs,androidstudio,git,figma&theme=dark" />
+<p align="center">
+  <a href="https://mohitmandalia.com">Portfolio ↗</a> &nbsp;
+  <a href="https://www.linkedin.com/in/mohit-mandalia/">LinkedIn ↗</a> &nbsp;
+  <a href="https://www.youtube.com/@MohitMandalia">YouTube ↗</a> &nbsp;
+  <a href="https://x.com/Mohit__M">X ↗</a> &nbsp;
+  <a href="mailto:hello@mohitmandalia.com">Email ↗</a>
 </p>
 
+I’m Mohit. I work on **AI code evaluation** at DataAnnotation, where I use Harbor to test model-generated solutions and write examples that teach models how to handle tricky cases.
+
+Previously, I managed the **Karma Drive SDK** at Intuit Credit Karma. At **Zendrive**, I built a Kotlin UI kit that cut integration time by **60%** and brought it to React Native.
+
+## Selected projects
+
+<table>
+<tr>
+<td width="64" align="center"><img src="https://github.com/user-attachments/assets/77f4c12b-b8b6-44c0-a2a4-e3912b654b19" width="32" alt="01"></td>
+<td><strong><a href="https://play.google.com/store/apps/details?id=com.mohitmandalia.piano">Piano ↗</a></strong> &nbsp; <code>Android</code><br>A pocket keyboard for recording a loop while the tune is still in your head.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://github.com/user-attachments/assets/b531ccea-4321-43af-ac17-b9990ae88ed4" width="32" alt="02"></td>
+<td><strong><a href="https://beat-blocks-seven.vercel.app/">Beat Blocks ↗</a></strong> &nbsp; <code>Browser game</code><br>Tap to stack blocks. Each one adds a sound to the beat, and taller towers unlock new instruments.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://github.com/user-attachments/assets/0ca23191-786d-48d5-80a5-070d2a00f947" width="32" alt="03"></td>
+<td><strong><a href="https://github.com/MohitMandalia/nest">Nest ↗</a></strong> &nbsp; <code>SwiftUI · AppKit</code><br>A macOS utility that sorts AirDrop files into a folder you choose and keeps recent transfers on a file shelf.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://github.com/user-attachments/assets/e29a72ac-0c6b-4a91-9562-b7f74d4df270" width="32" alt="04"></td>
+<td><strong><a href="https://riffle.studio">Riffle Studio ↗</a></strong> &nbsp; <code>Next.js · Liveblocks</code><br>As a founding engineer, I built real-time editing on a shared music canvas and a floating keyboard with pitch bend and custom samples.</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://github.com/user-attachments/assets/6ea16314-0c34-4158-96ab-7248d63894a9" width="32" alt="05"></td>
+<td><strong><a href="https://github.com/MohitMandalia/HttpKt">HttpKt ↗</a></strong> &nbsp; <code>Kotlin</code><br>An HTTP/1.1 server I wrote from scratch using raw sockets and a state machine to parse requests.</td>
+</tr>
+</table>
+
+## Open source
+
+- **[PostHog](https://github.com/PostHog/posthog-android)** · Contributed fixes and features to the Android SDK ([#476](https://github.com/PostHog/posthog-android/pull/476), [#431](https://github.com/PostHog/posthog-android/pull/431), [#416](https://github.com/PostHog/posthog-android/pull/416)) and the [Kotlin Multiplatform SDK](https://github.com/PostHog/posthog-kmp/pull/1).
+- **[Google Horologist](https://github.com/google/horologist)** · Built and tested `CompactChip` and `OutlinedChip` for Wear OS in Jetpack Compose ([#1579](https://github.com/google/horologist/pull/1579), [#1641](https://github.com/google/horologist/pull/1641)).
+- **[Ivy Wallet](https://github.com/Ivy-Apps/ivy-wallet)** · Added automatic theme switching based on device settings and helped build [Google Drive sync](https://github.com/Ivy-Apps/ivy-wallet/issues/34).
+
 <details>
-<summary><b>🔍 Full breakdown</b></summary>
-<br/>
+<summary><strong>Languages & tools</strong></summary>
 
-**Android** · Kotlin · Jetpack Compose · Dagger-Hilt/Dagger 2 · Coroutines · Flow/StateFlow/SharedFlow · Room
-
-**iOS** · Swift · SwiftUI · Alamofire · KingFisher
-
-**Cross-platform / Web** · Kotlin Multiplatform · React · React Native · Next.js · TypeScript · Supabase
-
-**Testing & Tooling** · JUnit · MockK · Mockito · CircleCI · Crashlytics · Git
-
-**AI** · Agentic workflows · Harbor Framework · MCP
+| Area | Tools |
+| :--- | :--- |
+| AI evaluation & agents | Python, Harbor, MCP |
+| Android & shared code | Kotlin, Java, Jetpack Compose, Coroutines, Flow, Room, Hilt, Kotlin Multiplatform |
+| iOS | Swift, SwiftUI, Alamofire, Kingfisher |
+| Web & real-time collaboration | TypeScript, JavaScript, React, React Native, Next.js, Liveblocks, Supabase |
+| Testing & delivery | JUnit, MockK, Mockito, CircleCI, Crashlytics |
 
 </details>
 
 ---
 
-### Things I've Built
-
-> 🔗 **[posthog-android](https://github.com/MohitMandalia/posthog-android)** — contributing fixes and features to PostHog's official Android & KMP SDKs ([#476](https://github.com/PostHog/posthog-android/pull/476), [#431](https://github.com/PostHog/posthog-android/pull/431), [#416](https://github.com/PostHog/posthog-android/pull/416))
-
-> ⌨️ **HttpKt** — a raw HTTP/1.1 server written from scratch in Kotlin, complete with a hand-rolled request-parsing state machine (no frameworks, just sockets and stubbornness)
-
-> 🎨 **Riffle Studio** — real-time multiplayer collaboration on an infinite canvas, built with Liveblocks + Next.js + Python; also shipped a floating keyboard with pitch-bending and custom sound sample support
-
-> ⌚ **[Horologist](https://github.com/google/horologist)** — contributed `CompactChip` and `OutlinedChip` components (+ tests) to Google's Compose library for Wear OS
-
-> 💸 **[Ivy Wallet](https://github.com/Ivy-Apps/ivy-wallet)** — open-source expense manager, 100K+ downloads; built an auto-theme feature and helped ship Google Drive sync
-
-> 🧱 **IQL UI Kit** — designed and built a UI toolkit from scratch (Kotlin, Room, Flow, Coroutines) that cut integration time for client teams by 60%, plus a bridge layer exposing it to React Native
-
----
-
-### Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohit-mandalia/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/Mohit__M"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://buymeacoffee.com/mohitmandalia"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
-</p>
-
-<div align="center">
-<sub>Thanks for stopping by — if any of these projects overlap with what you're building, open an issue or say hi 👋</sub>
-</div>
+I play guitar, keyboard, and kalimba. [Listen on YouTube ↗](https://www.youtube.com/@MohitMandalia) · [Buy me a coffee](https://buymeacoffee.com/mohitmandalia)
