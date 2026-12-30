@@ -8,9 +8,7 @@
   <a href="mailto:hello@mohitmandalia.com">Email ↗</a>
 </p>
 
-I’m Mohit. I work on **AI code evaluation** at DataAnnotation, where I use Harbor to test model-generated solutions and write examples that teach models how to handle tricky cases.
-
-Previously, I managed the **Karma Drive SDK** at Intuit Credit Karma. At **Zendrive**, I built a Kotlin UI kit that cut integration time by **60%** and brought it to React Native.
+I’m Mohit. I work on **AI code evaluation** at DataAnnotation. I contribute to open source.
 
 ## Selected projects
 
